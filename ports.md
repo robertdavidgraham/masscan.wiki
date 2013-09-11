@@ -10,9 +10,9 @@ If the same parameter specified a second time, the effective is additive:
 
     # masscan -p20-25 --ports 80
 
-To remove a port, use the `--remove-ports` parameter:
+To remove a port, use the `--exclude-ports` parameter:
 
-    # masscan -p20-26,80 --remove-ports 26
+    # masscan -p20-26,80 --exclude-ports 26
 
 By defaults, this parameter assumes TCP ports. To specify UDP ports, the "U:" option should be put in front:
 
