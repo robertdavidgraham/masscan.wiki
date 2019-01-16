@@ -11,7 +11,7 @@ be careful with how large a value you put here, because it can melt your network
 
 The rate is a floating point number. Therefore, you can transmit slower than one packet per second. The following example transmits at one packet every two seconds, useful for testing:
 
-    #masscan --rate 0.5
+    # masscan --rate 0.5
 
 **Nmap compatibility:** Since `nmap` is synchronous, and `masscan` asynchronous, how rate is calculated is fundamentally different. Timeouts don't affect rate in an asynchronous system, for example. Thus, all the `nmap` parameters don't apply. However, we will treat the parameters `--min-rate` and `--max-rate` the same as
 rate. 
